@@ -1,0 +1,36 @@
+{
+  "name": "ablihub/ablihub",
+  "description": "Official PHP SDK for AbliHub (abli-1) — Anonymous Uncensored & Weight-Level Abliterated OpenAI-Compatible LLM API",
+  "type": "library",
+  "keywords": [
+    "ablihub",
+    "abliterated",
+    "uncensored-llm",
+    "openai-compatible",
+    "ai-api",
+    "llm",
+    "chatgpt-alternative"
+  ],
+  "homepage": "https://abliteratedhub.com",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "AbliHub Engineering",
+      "homepage": "https://abliteratedhub.com"
+    }
+  ],
+  "support": {
+    "docs": "https://abliteratedhub.com/docs",
+    "source": "https://abliteratedhub.com/client"
+  },
+  "require": {
+    "php": ">=7.4",
+    "ext-curl": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "AbliHub\\": "src/"
+    }
+  }
+}
